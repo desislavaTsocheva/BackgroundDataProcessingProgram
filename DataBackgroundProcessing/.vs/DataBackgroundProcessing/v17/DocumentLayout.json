@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\viole\\OneDrive\\\u0420\u0430\u0431\u043E\u0442\u0435\u043D \u043F\u043B\u043E\u0442\\DataBackgroundProcessing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{32F14816-1B08-4368-9F80-272DCC6AF634}|DataBackgroundProcessing\\DataBackgroundProcessing.csproj|c:\\users\\viole\\onedrive\\\u0440\u0430\u0431\u043E\u0442\u0435\u043D \u043F\u043B\u043E\u0442\\databackgroundprocessing\\databackgroundprocessing\\models\\countymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F14816-1B08-4368-9F80-272DCC6AF634}|DataBackgroundProcessing\\DataBackgroundProcessing.csproj|solutionrelative:databackgroundprocessing\\models\\countymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F14816-1B08-4368-9F80-272DCC6AF634}|DataBackgroundProcessing\\DataBackgroundProcessing.csproj|c:\\users\\viole\\onedrive\\\u0440\u0430\u0431\u043E\u0442\u0435\u043D \u043F\u043B\u043E\u0442\\databackgroundprocessing\\databackgroundprocessing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F14816-1B08-4368-9F80-272DCC6AF634}|DataBackgroundProcessing\\DataBackgroundProcessing.csproj|solutionrelative:databackgroundprocessing\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F14816-1B08-4368-9F80-272DCC6AF634}|DataBackgroundProcessing\\DataBackgroundProcessing.csproj|c:\\users\\viole\\onedrive\\\u0440\u0430\u0431\u043E\u0442\u0435\u043D \u043F\u043B\u043E\u0442\\databackgroundprocessing\\databackgroundprocessing\\data\\statestatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F14816-1B08-4368-9F80-272DCC6AF634}|DataBackgroundProcessing\\DataBackgroundProcessing.csproj|solutionrelative:databackgroundprocessing\\data\\statestatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{32F14816-1B08-4368-9F80-272DCC6AF634}|DataBackgroundProcessing\\DataBackgroundProcessing.csproj|c:\\users\\viole\\onedrive\\\u0440\u0430\u0431\u043E\u0442\u0435\u043D \u043F\u043B\u043E\u0442\\databackgroundprocessing\\databackgroundprocessing\\services\\demographicsworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{32F14816-1B08-4368-9F80-272DCC6AF634}|DataBackgroundProcessing\\DataBackgroundProcessing.csproj|solutionrelative:databackgroundprocessing\\services\\demographicsworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DemographicsWorker.cs",
+              "DocumentMoniker": "C:\\Users\\viole\\OneDrive\\\u0420\u0430\u0431\u043E\u0442\u0435\u043D \u043F\u043B\u043E\u0442\\DataBackgroundProcessing\\DataBackgroundProcessing\\Services\\DemographicsWorker.cs",
+              "RelativeDocumentMoniker": "DataBackgroundProcessing\\Services\\DemographicsWorker.cs",
+              "ToolTip": "C:\\Users\\viole\\OneDrive\\\u0420\u0430\u0431\u043E\u0442\u0435\u043D \u043F\u043B\u043E\u0442\\DataBackgroundProcessing\\DataBackgroundProcessing\\Services\\DemographicsWorker.cs",
+              "RelativeToolTip": "DataBackgroundProcessing\\Services\\DemographicsWorker.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T17:05:52.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StateStatistics.cs",
+              "DocumentMoniker": "C:\\Users\\viole\\OneDrive\\\u0420\u0430\u0431\u043E\u0442\u0435\u043D \u043F\u043B\u043E\u0442\\DataBackgroundProcessing\\DataBackgroundProcessing\\Data\\StateStatistics.cs",
+              "RelativeDocumentMoniker": "DataBackgroundProcessing\\Data\\StateStatistics.cs",
+              "ToolTip": "C:\\Users\\viole\\OneDrive\\\u0420\u0430\u0431\u043E\u0442\u0435\u043D \u043F\u043B\u043E\u0442\\DataBackgroundProcessing\\DataBackgroundProcessing\\Data\\StateStatistics.cs",
+              "RelativeToolTip": "DataBackgroundProcessing\\Data\\StateStatistics.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T16:46:08.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\viole\\OneDrive\\\u0420\u0430\u0431\u043E\u0442\u0435\u043D \u043F\u043B\u043E\u0442\\DataBackgroundProcessing\\DataBackgroundProcessing\\Program.cs",
+              "RelativeDocumentMoniker": "DataBackgroundProcessing\\Program.cs",
+              "ToolTip": "C:\\Users\\viole\\OneDrive\\\u0420\u0430\u0431\u043E\u0442\u0435\u043D \u043F\u043B\u043E\u0442\\DataBackgroundProcessing\\DataBackgroundProcessing\\Program.cs",
+              "RelativeToolTip": "DataBackgroundProcessing\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T16:30:03.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CountyModels.cs",
+              "DocumentMoniker": "C:\\Users\\viole\\OneDrive\\\u0420\u0430\u0431\u043E\u0442\u0435\u043D \u043F\u043B\u043E\u0442\\DataBackgroundProcessing\\DataBackgroundProcessing\\Models\\CountyModels.cs",
+              "RelativeDocumentMoniker": "DataBackgroundProcessing\\Models\\CountyModels.cs",
+              "ToolTip": "C:\\Users\\viole\\OneDrive\\\u0420\u0430\u0431\u043E\u0442\u0435\u043D \u043F\u043B\u043E\u0442\\DataBackgroundProcessing\\DataBackgroundProcessing\\Models\\CountyModels.cs",
+              "RelativeToolTip": "DataBackgroundProcessing\\Models\\CountyModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T16:23:12.914Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

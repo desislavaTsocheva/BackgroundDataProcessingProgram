@@ -1,0 +1,43 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "DataBackgroundProcessing",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/demographics": {
+      "get": {
+        "tags": [
+          "DataBackgroundProcessing"
+        ],
+        "parameters": [
+          {
+            "name": "state",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/test_data": {
+      "get": {
+        "tags": [
+          "DataBackgroundProcessing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": { }
+}

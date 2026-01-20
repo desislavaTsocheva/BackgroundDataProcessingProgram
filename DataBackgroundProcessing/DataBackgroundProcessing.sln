@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBackgroundProcessing", "DataBackgroundProcessing\DataBackgroundProcessing.csproj", "{32F14816-1B08-4368-9F80-272DCC6AF634}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataBackgroundProcessing.Tests", "DataBackgroundProcessing.Tests\DataBackgroundProcessing.Tests.csproj", "{4296B5DB-0BFB-4838-848A-25082914A052}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{32F14816-1B08-4368-9F80-272DCC6AF634}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32F14816-1B08-4368-9F80-272DCC6AF634}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32F14816-1B08-4368-9F80-272DCC6AF634}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32F14816-1B08-4368-9F80-272DCC6AF634}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4296B5DB-0BFB-4838-848A-25082914A052}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4296B5DB-0BFB-4838-848A-25082914A052}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4296B5DB-0BFB-4838-848A-25082914A052}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4296B5DB-0BFB-4838-848A-25082914A052}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {85A85DA4-93F4-470B-A1A8-C8FB4E16BED6}
+	EndGlobalSection
+EndGlobal
